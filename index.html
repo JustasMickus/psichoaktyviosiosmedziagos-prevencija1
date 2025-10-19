@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Psichoaktyviųjų medžiagų prevencija</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; scroll-behavior: smooth; }
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #f7f9fb;
+      color: #1e293b;
+      overflow-x: hidden;
+    }
+
+    /* ===== NAVBAR ===== */
+    header {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%;
+      background: #ffffffcc;
+      backdrop-filter: blur(10px);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      z-index: 1000;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 1rem;
+      color: #2563eb;
+      text-transform: uppercase;
+    }
+
+    nav {
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #1e293b;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover, nav a.active {
+      color: #2563eb;
+    }
+
+    /* ===== HAMBURGER ===== */
+    .menu-toggle {
+      display: none;
+      flex-direction: column;
+      justify-content: space-between;
+      width: 25px;
+      height: 18px;
+      cursor: pointer;
+    }
+
+    .menu-toggle span {
+      height: 3px;
+      width: 100%;
+      background: #2563eb;
+      border-radius: 2px;
+      transition: 0.3s;
+    }
+
+    /* Mobile nav menu */
+    @media (max-width: 768px) {
+      nav {
+        position: fixed;
+        top: 60px;
+        right: -100%;
+        background: white;
+        flex-direction: column;
+        align-items: center;
+        width: 200px;
+        border-left: 1px solid #e2e8f0;
+        box-shadow: -2px 0 10px rgba(0,0,0,0.1);
+        transition: right 0.3s;
+        padding: 20px 0;
+      }
+
+      nav.open {
+        right: 0;
+      }
+
+      .menu-toggle {
+        display: flex;
+      }
+    }
+
+    /* ===== SECTIONS ===== */
+    section {
+      padding: 100px 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 1s ease, transform 1s ease;
+    }
+
+    section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    section h2 {
+      color: #2563eb;
+      margin-bottom: 1rem;
+      font-size: 2rem;
+      text-align: center;
+    }
+
+    section p {
+      margin-bottom: 1rem;
+      text-align: center;
+      line-height: 1.6;
+    }
+
+    ul { list-style: none; padding-left: 0; }
+    li { margin-bottom: 0.8rem; }
+
+    /* ===== HERO ===== */
+    #home {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: linear-gradient(135deg, #93c5fd, #bfdbfe);
+    }
+
+    #home h1 {
+      font-size: 2.5rem;
+      color: #1e3a8a;
+      margin-bottom: 1rem;
+    }
+
+    #home p {
+      color: #1e293b;
+      max-width: 600px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 0;
+      background: #2563eb;
+      color: white;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">Psichoaktyviųjų medžiagų prevencija</div>
+    <div class="menu-toggle" id="menu-toggle">
+      <span></span><span></span><span></span>
+    </div>
+    <nav id="nav">
+      <a href="#home" class="active">Pradžia</a>
+      <a href="#medziagos">Medžiagos</a>
+      <a href="#pagalba">Pagalba</a>
+      <a href="#kontaktai">Kontaktai</a>
+    </nav>
+  </header>
+
+  <section id="home">
+    <h1>Psichoaktyviųjų medžiagų prevencija</h1>
+    <p>Sužinok, kodėl verta rinktis sveiką gyvenimo būdą ir kaip išvengti priklausomybių.</p>
+  </section>
+
+  <section id="medziagos">
+    <h2>Psichoaktyviosios medžiagos</h2>
+    <p>Informacija apie dažniausiai vartojamas medžiagas ir jų poveikį sveikatai.</p>
+    <ul>
+      <li><strong>Alkoholis</strong> – toksiška medžiaga, sukelianti priklausomybę.</li>
+      <li><strong>Tabakas</strong> – didina plaučių ligų ir vėžio riziką.</li>
+      <li><strong>Elektroninės cigaretės</strong> – klaidingai laikomos saugiomis.</li>
+      <li><strong>Naujos medžiagos</strong> – pavojingos ir neprognozuojamos.</li>
+      <li><strong>Vaistai</strong> – priklausomybės rizika be gydytojo priežiūros.</li>
+      <li><strong>Lakiosios medžiagos</strong> – gali sukelti mirtiną apsinuodijimą.</li>
+      <li><strong>Energiniai gėrimai</strong> – stimuliuoja nervų sistemą, sukelia priklausomybę.</li>
+    </ul>
+  </section>
+
+  <section id="pagalba">
+    <h2>Kur kreiptis pagalbos</h2>
+    <p>Pagalba visada pasiekiama – štai keli kontaktai:</p>
+    <ul>
+      <li><strong>Klaipėdos visuomenės sveikatos biuras</strong> – konsultacijos ir prevencijos programos.</li>
+      <li><strong>Respublikinis priklausomybės ligų centras</strong> – gydymas ir psichologinė pagalba.</li>
+      <li><strong>Klaipėdos pedagoginė psichologinė tarnyba</strong> – emocinė pagalba moksleiviams ir tėvams.</li>
+      <li><strong>Jaunimo linija</strong> – tel. <a href="tel:880028888">8 800 28888</a></li>
+      <li><strong>Vaikų linija</strong> – tel. <a href="tel:116111">116111</a></li>
+    </ul>
+  </section>
+
+  <section id="kontaktai">
+    <h2>Kontaktai</h2>
+    <p><strong>Psichologė:</strong> <a href="mailto:lina.galvoniene@azuolynogimnazija.lt">lina.galvoniene@azuolynogimnazija.lt</a></p>
+    <p><strong>Socialinė pedagogė:</strong> <a href="mailto:deimante.juozaitiene@azuolynogimnazija.lt">deimante.juozaitiene@azuolynogimnazija.lt</a></p>
+    <p><strong>Visuomenės sveikatos specialistė:</strong> <a href="mailto:azuolynas@sveikatosbiuras.lt">azuolynas@sveikatosbiuras.lt</a></p>
+  </section>
+
+  <footer>
+    © 2025 Psichoaktyviųjų medžiagų prevencija
+  </footer>
+
+  <script>
+    // Hamburger menu toggle
+    const toggle = document.getElementById('menu-toggle');
+    const nav = document.getElementById('nav');
+    toggle.addEventListener('click', () => {
+      nav.classList.toggle('open');
+    });
+
+    // Scroll animations
+    const sections = document.querySelectorAll('section');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.2 });
+
+    sections.forEach(section => observer.observe(section));
+
+    // Close nav after clicking (mobile)
+    document.querySelectorAll('nav a').forEach(link => {
+      link.addEventListener('click', () => {
+        nav.classList.remove('open');
+      });
+    });
+  </script>
+</body>
+</html>
